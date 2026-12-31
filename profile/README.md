@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://openworldrepo.com"><img src="banner.png" alt="Open World Repo: 8,122 works of the world's written heritage in full text, on a shelf of leather-bound books"></a>
+  <a href="https://openworldrepo.com"><img src="banner.png" alt="Open World Repo: the world's written heritage in full text, on a shelf of leather-bound books"></a>
 </p>
 
 Open World Repo brings together the written heritage of the world, from east to west and north to south: Greek, Latin and Sanskrit literature, the Chinese classics, the Tibetan canon, Syriac, Coptic and Ethiopic works, and novels and plays of Europe. Every work has a permanent ID, and every text names its source, its edition and its licence.
@@ -8,8 +8,11 @@ Open World Repo brings together the written heritage of the world, from east to 
 
 | Repository | What it holds |
 | --- | --- |
-| [openworldrepo](https://github.com/openworldrepo/openworldrepo) | The catalog and the full texts: 8,122 works in 9,269 editions |
-| [owrep](https://github.com/openworldrepo/owrep) | The Rust core, the `owr` command and the app: search, read, download and convert to txt, md, json or csv |
+| [openworldrepo](https://github.com/openworldrepo/openworldrepo) | The catalog and the full texts: 13,348 works in 14,813 editions |
+| [text-east-asia](https://github.com/openworldrepo/text-east-asia) | Most of the Chinese texts |
+| [owrep](https://github.com/openworldrepo/owrep) | The Rust core, the `owr` command and the app: search, read, download, cite, and convert to txt, md, json or csv |
+
+There is a full copy of the texts and the catalog on [Hugging Face](https://huggingface.co/openworldrepo), renewed after every release.
 
 ### Try it
 
@@ -33,6 +36,6 @@ owr export homer-iliad -f txt
 
 Found a mistake in a title, a date or a text, or know an edition we should add? Open an issue in [openworldrepo](https://github.com/openworldrepo/openworldrepo/issues).
 
-The texts come from ten open archives, among them the [Perseus Digital Library](https://www.perseus.tufts.edu), [Kanripo](https://www.kanripo.org), [ELTeC](https://www.distant-reading.net/eltec/) and [DraCor](https://dracor.org). Each keeps its own licence, and some may not be used commercially. The catalog is CC BY 4.0 and the code is MIT.
+The texts come from eleven open archives, among them the [Perseus Digital Library](https://www.perseus.tufts.edu), [Kanripo](https://www.kanripo.org), [ELTeC](https://www.distant-reading.net/eltec/) and [DraCor](https://dracor.org). Each keeps its own licence, and some may not be used commercially. The catalog is CC BY 4.0 and the code is MIT.
 
 Works of the Islamic world are in the sister project, [Open Islamic Repo](https://github.com/openislamicrepo).
